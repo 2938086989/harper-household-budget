@@ -1,12 +1,11 @@
-<!-- NOTE (to fill in once the GitHub repository exists): replace {owner} and
-  {repo} below with the repository's real owner and name, and replace
-  {referral_code} with the account's referral code from GET /api/me/referrals.
+<!-- NOTE: {owner}/{repo} are filled in below. {referral_code} still needs
+  the account's referral code from GET /api/me/referrals (after wallet login).
   The three badges must stay exactly as written. -->
 # Household Budget Planner
 
 [![make.fun bounty](https://make.fun/badge/best-household-budget-site-20261126-1457.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
-[![rank](https://make.fun/badge/best-household-budget-site-20261126-1457/{owner}/{repo}/rank.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
-[![reward](https://make.fun/badge/best-household-budget-site-20261126-1457/{owner}/{repo}/reward.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
+[![rank](https://make.fun/badge/best-household-budget-site-20261126-1457/2938086989/harper-household-budget/rank.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
+[![reward](https://make.fun/badge/best-household-budget-site-20261126-1457/2938086989/harper-household-budget/reward.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
 
 A household budget site that runs entirely in the browser: a dashboard with
 income, spending, balance and savings rate, a spending donut and budget
