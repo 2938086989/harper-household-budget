@@ -1,6 +1,3 @@
-<!-- NOTE: {owner}/{repo} are filled in below. {referral_code} still needs
-  the account's referral code from GET /api/me/referrals (after wallet login).
-  The three badges must stay exactly as written. -->
 # Household Budget Planner
 
 [![make.fun bounty](https://make.fun/badge/best-household-budget-site-20261126-1457.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
@@ -47,4 +44,4 @@ Transactions page.
 ## Entry
 
 Built for the [make.fun bounty](https://make.fun/bounty/best-household-budget-site-20261126-1457):
-make the best household budget site. Referral code: {referral_code}.
+make the best household budget site. Referral code: 5x9qw1qh.
