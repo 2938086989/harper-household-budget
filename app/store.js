@@ -18,13 +18,44 @@ function loadFromStorage() {
     const raw = window.localStorage.getItem(STORAGE_KEY);
     if (!raw) return null;
     const parsed = JSON.parse(raw);
-    if (!Array.isArray(parsed.transactions) || typeof parsed.budgets !== 'object' || parsed.budgets === null) {
+    if (
+      !Array.isArray(parsed.transactions) ||
+      !parsed.transactions.every(isValidTransaction) ||
+      !isValidBudgets(parsed.budgets)
+    ) {
       return null;
     }
     return parsed;
   } catch {
     return null;
   }
+}
+
+// A stored transaction is only usable if it has every field the store and
+// the views rely on, in the right shape. One bad entry (a null date, a
+// string amount, ...) would otherwise crash the app at load or poison
+// every total with NaN, so anything malformed falls back to the sample data.
+function isValidTransaction(t) {
+  return (
+    t !== null &&
+    typeof t === 'object' &&
+    typeof t.id === 'string' &&
+    typeof t.date === 'string' &&
+    /^\d{4}-\d{2}-\d{2}$/.test(t.date) &&
+    (t.type === 'income' || t.type === 'expense') &&
+    typeof t.category === 'string' &&
+    typeof t.amount === 'number' &&
+    Number.isFinite(t.amount) &&
+    typeof t.note === 'string'
+  );
+}
+
+function isValidBudgets(budgets) {
+  return (
+    typeof budgets === 'object' &&
+    budgets !== null &&
+    Object.values(budgets).every((v) => typeof v === 'number' && Number.isFinite(v))
+  );
 }
 
 function seedState() {
